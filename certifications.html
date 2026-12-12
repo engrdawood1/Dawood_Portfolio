@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Engr Dawood</title>
+    <meta name="description" content="Certifications, diplomas, badges, and internships of Engr Dawood including Google Cloud ADK, DIT BTE Peshawar, NAVTTC Web Development, HEC Project Presentation, CodeAlpha, and Adobe Photoshop.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        base: '#070b14',
+                        surface: '#0f172a',
+                        accent: '#22d3ee',
+                        accent2: '#6366f1',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #070b14;
+            color: #f8fafc;
+            background-image:
+                radial-gradient(at 15% 15%, rgba(34, 211, 238, 0.08) 0px, transparent 45%),
+                radial-gradient(at 85% 20%, rgba(99, 102, 241, 0.09) 0px, transparent 45%);
+        }
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.68);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(148, 163, 184, 0.14);
+        }
+        .bento-card {
+            background: linear-gradient(145deg, rgba(15, 23, 42, 0.85), rgba(9, 13, 24, 0.9));
+            border: 1px solid rgba(148, 163, 184, 0.12);
+            transition: all 0.3s ease;
+        }
+        .bento-card:hover {
+            border-color: rgba(34, 211, 238, 0.45);
+            transform: translateY(-4px);
+            box-shadow: 0 18px 40px -15px rgba(34, 211, 238, 0.18);
+        }
+        .text-gradient {
+            background: linear-gradient(120deg, #22d3ee 0%, #818cf8 55%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-cyan-400 selection:text-slate-950 overflow-x-hidden">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="fixed top-0 w-full z-50 glass-panel">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl overflow-hidden bg-gradient-to-br from-cyan-400 to-indigo-600 flex items-center justify-center shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition">
+                        <img src="images/1.png" alt="Engr Dawood" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div>
+                        <span class="font-bold text-xl tracking-tight text-white">Engr <span class="text-cyan-400">Dawood</span></span>
+                        <span class="block text-[10px] font-mono text-slate-400 uppercase tracking-widest">Portfolio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-7">
+                    <a href="index.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">Home</a>
+                    <a href="about.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">About</a>
+                    <a href="projects.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">Projects</a>
+                    <a href="certifications.html" class="text-cyan-400 font-semibold text-sm border-b-2 border-cyan-400 pb-1">Certifications</a>
+                    <a href="services.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">Services</a>
+                    <a href="contact.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">Contact</a>
+                </nav>
+
+                <!-- Direct WhatsApp CTA -->
+                <div class="hidden lg:flex items-center">
+                    <a href="https://wa.me/923295922734?text=Assalam-o-Alaikum%20Engr%20Dawood,%20I%20visited%20your%20portfolio." target="_blank" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/20 transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-base"></i> Let's Talk
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-300 hover:text-white p-2 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden glass-panel border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
+            <a href="index.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">Home</a>
+            <a href="about.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">About</a>
+            <a href="projects.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">Projects</a>
+            <a href="certifications.html" class="block px-3 py-2.5 rounded-lg bg-cyan-400/10 text-cyan-400 font-semibold">Certifications</a>
+            <a href="services.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">Services</a>
+            <a href="contact.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">Contact</a>
+            <a href="https://wa.me/923295922734" target="_blank" class="block text-center mt-3 px-4 py-3 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 text-slate-950 font-bold">
+                <i class="fab fa-whatsapp mr-2"></i> Chat on WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- ================= CERTIFICATIONS HEADER ================= -->
+    <main class="pt-32 pb-24 lg:pt-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-cyan-400/10 text-cyan-300 font-mono text-xs uppercase tracking-widest">
+                    Verified Credentials
+                </span>
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-white mt-3 leading-tight">
+                    Certifications, Diplomas & <span class="text-gradient">Internships</span>
+                </h1>
+                <p class="text-slate-400 mt-4 text-base sm:text-lg leading-relaxed">
+                    Official diplomas, technical training, badges, project presentations, and internship records. Click "View Certificate" to inspect any document image or verify credential links.
+                </p>
+            </div>
+
+            <!-- ================= CERTIFICATES GRID ================= -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- 1. Engineer AI Agents with Agent Development Kit (ADK) - Google Cloud -->
+                <div class="bento-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 bg-slate-900 border-b border-slate-800 overflow-hidden flex items-center justify-center cursor-pointer"
+                             onclick="openCertificateModal('images/google-cloud-adk.jpg', 'Engineer AI Agents with Agent Development Kit (ADK)', 'Google Cloud • Intermediate Skill Badge')">
+                            <img
+                                src="images/google-cloud-adk.jpg"
+                                alt="Engineer AI Agents with Agent Development Kit (ADK) - Google Cloud"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                            >
+                            <div class="flex flex-col items-center justify-center text-center p-6">
+                                <div class="w-14 h-14 rounded-2xl bg-sky-400/10 text-sky-400 flex items-center justify-center text-2xl mb-3">
+                                    <i class="fab fa-google"></i>
+                                </div>
+                                <span class="text-xs font-mono text-sky-300">Google Cloud Skill Badge</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Validation: Intermediate</span>
+                            </div>
+                            <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                                <span class="px-4 py-2 rounded-xl bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg">
+                                    <i class="fas fa-expand"></i> Quick Preview
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-sky-400/10 text-sky-300 font-mono text-xs">Intermediate</span>
+                                <span class="text-xs font-mono text-slate-400">Google Cloud</span>
+                            </div>
+                            <h2 class="text-xl font-bold text-white leading-snug">
+                                Engineer AI Agents with Agent Development Kit (ADK)
+                            </h2>
+                            <p class="text-sm text-sky-400 font-medium mt-1">
+                                Issued by Google Cloud
+                            </p>
+                            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                                Demonstrates skills in formulating real-world language model research problems, building a simple tokenizer, preparing a dataset for training a transformer language model, and running the training loop of a small language model.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2 flex flex-col gap-2.5">
+                        <a
+                            href="https://www.credly.com/badges/2763000d-9e37-4639-a5b2-9bce047d5d60/linked_in?t=tp8lys"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/15">
+                            <i class="fas fa-external-link-alt"></i> Verify on Credly
+                        </a>
+                        <button
+                            type="button"
+                            onclick="openCertificateModal('images/google-cloud-adk.jpg', 'Engineer AI Agents with Agent Development Kit (ADK)', 'Google Cloud • Intermediate Skill Badge')"
+                            class="w-full py-2.5 px-4 rounded-xl glass-panel hover:border-cyan-400/50 text-slate-200 font-semibold text-xs transition flex items-center justify-center gap-2">
+                            <i class="fas fa-eye"></i> View Certificate Image
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. Diploma in Information Technology (1 Year) - BTE Peshawar -->
+                <div class="bento-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 bg-slate-900 border-b border-slate-800 overflow-hidden flex items-center justify-center cursor-pointer"
+                             onclick="openCertificateModal('images/dit-bte-peshawar.jpg', 'Diploma in Information Technology (1 Year)', 'BTE Peshawar • Grade A (1014/1400)')">
+                            <img
+                                src="images/dit-bte-peshawar.jpg"
+                                alt="Diploma in Information Technology - BTE Peshawar"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                            >
+                            <div class="hidden flex-col items-center justify-center text-center p-6">
+                                <div class="w-14 h-14 rounded-2xl bg-cyan-400/10 text-cyan-400 flex items-center justify-center text-2xl mb-3">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <span class="text-xs font-mono text-slate-300">images/dit-bte-peshawar.jpg</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Place certificate image in images folder</span>
+                            </div>
+                            <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                                <span class="px-4 py-2 rounded-xl bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg">
+                                    <i class="fas fa-expand"></i> Quick Preview
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300 font-mono text-xs">1 Year Diploma</span>
+                                <span class="text-xs font-mono text-slate-400">2nd Term 2023 • Grade A</span>
+                            </div>
+                            <h2 class="text-xl font-bold text-white leading-snug">
+                                Diploma in Information Technology (DIT)
+                            </h2>
+                            <p class="text-sm text-cyan-400 font-medium mt-1">
+                                KP Board of Technical & Commerce Education, Peshawar
+                            </p>
+                            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                                Completed one-year Information Technology diploma via Institute of Professional Studies Bajaur, securing 1014/1400 marks with Grade A.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2">
+                        <button
+                            type="button"
+                            onclick="openCertificateModal('images/dit-bte-peshawar.jpg', 'Diploma in Information Technology (1 Year)', 'BTE Peshawar • Grade A (1014/1400)')"
+                            class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/15">
+                            <i class="fas fa-eye"></i> View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3. Web Development (6 Months) - NAVTTC -->
+                <div class="bento-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 bg-slate-900 border-b border-slate-800 overflow-hidden flex items-center justify-center cursor-pointer"
+                             onclick="openCertificateModal('images/navttc-web-dev.jpg', 'Web Development (6 Months)', 'NAVTTC')">
+                            <img
+                                src="images/navttc-web-dev.jpg"
+                                alt="Web Development - NAVTTC"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                            >
+                            <div class="hidden flex-col items-center justify-center text-center p-6">
+                                <div class="w-14 h-14 rounded-2xl bg-indigo-400/10 text-indigo-400 flex items-center justify-center text-2xl mb-3">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <span class="text-xs font-mono text-slate-300">images/navttc-web-dev.jpg</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Place certificate image in images folder</span>
+                            </div>
+                            <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                                <span class="px-4 py-2 rounded-xl bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg">
+                                    <i class="fas fa-expand"></i> Quick Preview
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-indigo-400/10 text-indigo-300 font-mono text-xs">6 Months Course</span>
+                                <span class="text-xs font-mono text-slate-400">NAVTTC</span>
+                            </div>
+                            <h2 class="text-xl font-bold text-white leading-snug">
+                                Web Development (6 Months)
+                            </h2>
+                            <p class="text-sm text-indigo-400 font-medium mt-1">
+                                National Vocational and Technical Training Commission (NAVTTC)
+                            </p>
+                            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                                Six-month technical training in web development covering core front-end and back-end web application fundamentals and practical build practices.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2">
+                        <button
+                            type="button"
+                            onclick="openCertificateModal('images/navttc-web-dev.jpg', 'Web Development (6 Months)', 'NAVTTC')"
+                            class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/15">
+                            <i class="fas fa-eye"></i> View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4. Certificate of Participation / Project Presentation - HEC NRPU / University of Sahiwal -->
+                <div class="bento-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 bg-slate-900 border-b border-slate-800 overflow-hidden flex items-center justify-center cursor-pointer"
+                             onclick="openCertificateModal('images/hec-entrepreneurship.jpg', 'Certificate of Participation / Project Presentation', 'HEC NRPU Funded Project • University of Sahiwal (18-19 May 2026)')">
+                            <img
+                                src="images/hec-entrepreneurship.jpg"
+                                alt="HEC Project Presentation Certificate"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                            >
+                            <div class="hidden flex-col items-center justify-center text-center p-6">
+                                <div class="w-14 h-14 rounded-2xl bg-emerald-400/10 text-emerald-400 flex items-center justify-center text-2xl mb-3">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <span class="text-xs font-mono text-slate-300">images/hec-entrepreneurship.jpg</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Place certificate image in images folder</span>
+                            </div>
+                            <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                                <span class="px-4 py-2 rounded-xl bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg">
+                                    <i class="fas fa-expand"></i> Quick Preview
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-emerald-400/10 text-emerald-300 font-mono text-xs">Project Presentation</span>
+                                <span class="text-xs font-mono text-slate-400">May 18–19, 2026</span>
+                            </div>
+                            <h2 class="text-xl font-bold text-white leading-snug">
+                                Certificate of Participation / Project Presentation
+                            </h2>
+                            <p class="text-sm text-emerald-400 font-medium mt-1">
+                                HEC NRPU Project • University of Sahiwal & IIUI
+                            </p>
+                            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                                Presented project in the Final Presentation Competition under HEC NRPU project "Promoting Youth-Led Entrepreneurship in Underserved Areas of Pakistan" at University of Sahiwal.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2">
+                        <button
+                            type="button"
+                            onclick="openCertificateModal('images/hec-entrepreneurship.jpg', 'Certificate of Participation / Project Presentation', 'HEC NRPU Funded Project • University of Sahiwal (18-19 May 2026)')"
+                            class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/15">
+                            <i class="fas fa-eye"></i> View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 5. Frontend Development Internship Offer Letter - CodeAlpha -->
+                <div class="bento-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 bg-slate-900 border-b border-slate-800 overflow-hidden flex items-center justify-center cursor-pointer"
+                             onclick="openCertificateModal('images/codealpha-internship.jpg', 'Frontend Development Internship', 'CodeAlpha • Oct 1 – Oct 30, 2026 (ID: CA/DF1/304655)')">
+                            <img
+                                src="images/codealpha-internship.jpg"
+                                alt="CodeAlpha Frontend Development Internship"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                            >
+                            <div class="hidden flex-col items-center justify-center text-center p-6">
+                                <div class="w-14 h-14 rounded-2xl bg-purple-400/10 text-purple-400 flex items-center justify-center text-2xl mb-3">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <span class="text-xs font-mono text-slate-300">images/codealpha-internship.jpg</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Place certificate image in images folder</span>
+                            </div>
+                            <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                                <span class="px-4 py-2 rounded-xl bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg">
+                                    <i class="fas fa-expand"></i> Quick Preview
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-purple-400/10 text-purple-300 font-mono text-xs">Virtual Internship</span>
+                                <span class="text-xs font-mono text-slate-400">Oct 2026</span>
+                            </div>
+                            <h2 class="text-xl font-bold text-white leading-snug">
+                                Frontend Development Internship
+                            </h2>
+                            <p class="text-sm text-purple-400 font-medium mt-1">
+                                CodeAlpha • Student ID: CA/DF1/304655
+                            </p>
+                            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                                Virtual Frontend Development Internship (1st October 2026 to 30th October 2026) focused on practical frontend development tasks and projects.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2">
+                        <button
+                            type="button"
+                            onclick="openCertificateModal('images/codealpha-internship.jpg', 'Frontend Development Internship', 'CodeAlpha • Oct 1 – Oct 30, 2026 (ID: CA/DF1/304655)')"
+                            class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/15">
+                            <i class="fas fa-eye"></i> View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 6. Learn Designing Using Adobe Photoshop from Scratch - Eduonix -->
+                <div class="bento-card rounded-3xl overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <div class="relative h-52 bg-slate-900 border-b border-slate-800 overflow-hidden flex items-center justify-center cursor-pointer"
+                             onclick="openCertificateModal('images/eduonix-photoshop.jpg', 'Learn Designing Using Adobe Photoshop from Scratch', 'Eduonix Learning Solutions • March 31, 2022')">
+                            <img
+                                src="images/eduonix-photoshop.jpg"
+                                alt="Learn Designing Using Adobe Photoshop - Eduonix"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                            >
+                            <div class="hidden flex-col items-center justify-center text-center p-6">
+                                <div class="w-14 h-14 rounded-2xl bg-pink-400/10 text-pink-400 flex items-center justify-center text-2xl mb-3">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <span class="text-xs font-mono text-slate-300">images/eduonix-photoshop.jpg</span>
+                                <span class="text-[11px] text-slate-500 mt-1">Place certificate image in images folder</span>
+                            </div>
+                            <div class="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                                <span class="px-4 py-2 rounded-xl bg-cyan-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg">
+                                    <i class="fas fa-expand"></i> Quick Preview
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-pink-400/10 text-pink-300 font-mono text-xs">Graphic Design</span>
+                                <span class="text-xs font-mono text-slate-400">March 31, 2022</span>
+                            </div>
+                            <h2 class="text-xl font-bold text-white leading-snug">
+                                Learn Designing Using Adobe Photoshop from Scratch
+                            </h2>
+                            <p class="text-sm text-pink-400 font-medium mt-1">
+                                Eduonix Learning Solutions
+                            </p>
+                            <p class="text-slate-400 text-sm mt-3 leading-relaxed">
+                                Certificate of Brilliance awarded for completing foundational and practical graphic design coursework in Adobe Photoshop.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-2">
+                        <button
+                            type="button"
+                            onclick="openCertificateModal('images/eduonix-photoshop.jpg', 'Learn Designing Using Adobe Photoshop from Scratch', 'Eduonix Learning Solutions • March 31, 2022')"
+                            class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/15">
+                            <i class="fas fa-eye"></i> View Certificate
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- ================= CERTIFICATE LIGHTBOX MODAL ================= -->
+    <div id="cert-modal" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-6" onclick="closeCertificateModal()">
+        <div class="glass-panel rounded-3xl max-w-4xl w-full overflow-hidden border border-cyan-400/30 shadow-2xl" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-slate-800">
+                <div>
+                    <h3 id="modal-cert-title" class="text-lg font-bold text-white">Certificate Title</h3>
+                    <p id="modal-cert-issuer" class="text-xs font-mono text-cyan-400">Issuing Authority</p>
+                </div>
+                <button type="button" onclick="closeCertificateModal()" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-red-500/20 text-slate-300 hover:text-red-400 flex items-center justify-center transition">
+                    <i class="fas fa-times text-lg"></i>
+                </button>
+            </div>
+
+            <div class="p-4 sm:p-6 bg-[#050810] flex items-center justify-center max-h-[78vh] overflow-auto">
+                <img id="modal-cert-img" src="" alt="Certificate Preview" class="max-h-[70vh] w-auto rounded-xl border border-slate-800 shadow-xl hidden">
+
+                <div id="modal-cert-missing" class="hidden text-center py-12 px-6">
+                    <div class="w-16 h-16 rounded-2xl bg-amber-400/10 text-amber-400 flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fas fa-image"></i>
+                    </div>
+                    <h4 class="text-white font-bold text-lg">Certificate Image Not Found</h4>
+                    <p class="text-slate-400 text-sm mt-2 max-w-md mx-auto">
+                        Please save your certificate photo inside the <code class="text-cyan-400 font-mono">images/</code> folder with the filename:
+                    </p>
+                    <p id="modal-cert-path" class="mt-3 inline-block px-4 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-cyan-300 font-mono text-xs"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="border-t border-slate-800 bg-[#04070d] pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 pb-10 border-b border-slate-800/80">
+                <div class="md:col-span-2">
+                    <a href="index.html" class="text-2xl font-bold text-white">Engr <span class="text-cyan-400">Dawood</span></a>
+                    <p class="text-slate-400 text-sm mt-3 max-w-md leading-relaxed">
+                        Software Engineer & Creative Designer working with HTML, CSS, JS, PHP & MySQL, C++, Graphic Designing, Data Entry, and Computer Typing.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-xs uppercase tracking-wider">Pages</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="index.html" class="hover:text-cyan-400 transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-cyan-400 transition">About</a></li>
+                        <li><a href="projects.html" class="hover:text-cyan-400 transition">Projects</a></li>
+                        <li><a href="certifications.html" class="hover:text-cyan-400 transition">Certifications</a></li>
+                        <li><a href="services.html" class="hover:text-cyan-400 transition">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-cyan-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-xs uppercase tracking-wider">Contact</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="https://wa.me/923295922734" target="_blank" class="hover:text-emerald-400 transition"><i class="fab fa-whatsapp mr-2"></i>+92 329 5922734</a></li>
+                        <li><a href="mailto:dawoodshahbjr3@gmail.com" class="hover:text-cyan-400 transition"><i class="far fa-envelope mr-2"></i>dawoodshahbjr3@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 Engr Dawood. All Rights Reserved.</p>
+                <p>Built by Engr Dawood</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const modal = document.getElementById('cert-modal');
+        const modalImg = document.getElementById('modal-cert-img');
+        const modalMissing = document.getElementById('modal-cert-missing');
+        const modalTitle = document.getElementById('modal-cert-title');
+        const modalIssuer = document.getElementById('modal-cert-issuer');
+        const modalPath = document.getElementById('modal-cert-path');
+
+        function openCertificateModal(imagePath, title, issuer) {
+            modalTitle.textContent = title;
+            modalIssuer.textContent = issuer;
+            modalPath.textContent = imagePath;
+
+            modalImg.classList.add('hidden');
+            modalMissing.classList.add('hidden');
+
+            modalImg.onload = function () {
+                modalImg.classList.remove('hidden');
+                modalMissing.classList.add('hidden');
+            };
+
+            modalImg.onerror = function () {
+                modalImg.classList.add('hidden');
+                modalMissing.classList.remove('hidden');
+            };
+
+            modalImg.src = imagePath;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeCertificateModal() {
+            modal.classList.add('hidden');
+            modalImg.src = '';
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeCertificateModal();
+            }
+        });
+    </script>
+</body>
+</html>

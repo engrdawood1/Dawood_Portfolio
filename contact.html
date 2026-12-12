@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Engr Dawood</title>
+    <meta name="description" content="Contact Engr Dawood via WhatsApp or Email for Web Development, C++, Graphic Designing, Data Entry, and Computer Typing.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        base: '#070b14',
+                        surface: '#0f172a',
+                        accent: '#22d3ee',
+                        accent2: '#6366f1',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #070b14;
+            color: #f8fafc;
+            background-image:
+                radial-gradient(at 15% 15%, rgba(34, 211, 238, 0.08) 0px, transparent 45%),
+                radial-gradient(at 85% 20%, rgba(99, 102, 241, 0.09) 0px, transparent 45%);
+        }
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.68);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(148, 163, 184, 0.14);
+        }
+        .bento-card {
+            background: linear-gradient(145deg, rgba(15, 23, 42, 0.85), rgba(9, 13, 24, 0.9));
+            border: 1px solid rgba(148, 163, 184, 0.12);
+            transition: all 0.3s ease;
+        }
+        .bento-card:hover {
+            border-color: rgba(34, 211, 238, 0.45);
+            transform: translateY(-4px);
+            box-shadow: 0 18px 40px -15px rgba(34, 211, 238, 0.18);
+        }
+        .text-gradient {
+            background: linear-gradient(120deg, #22d3ee 0%, #818cf8 55%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-cyan-400 selection:text-slate-950 overflow-x-hidden">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="fixed top-0 w-full z-50 glass-panel">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl overflow-hidden bg-gradient-to-br from-cyan-400 to-indigo-600 flex items-center justify-center shadow-lg shadow-cyan-500/20 group-hover:scale-105 transition">
+                        <img src="images/1.png" alt="Engr Dawood" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div>
+                        <span class="font-bold text-xl tracking-tight text-white">Engr <span class="text-cyan-400">Dawood</span></span>
+                        <span class="block text-[10px] font-mono text-slate-400 uppercase tracking-widest">Portfolio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-7">
+                    <a href="index.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">Home</a>
+                    <a href="about.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">About</a>
+                    <a href="projects.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">Projects</a>
+                    <a href="certifications.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">Certifications</a>
+                    <a href="services.html" class="text-slate-300 hover:text-cyan-400 font-medium text-sm transition">Services</a>
+                    <a href="contact.html" class="text-cyan-400 font-semibold text-sm border-b-2 border-cyan-400 pb-1">Contact</a>
+                </nav>
+
+                <!-- Direct WhatsApp CTA -->
+                <div class="hidden lg:flex items-center">
+                    <a href="https://wa.me/923295922734?text=Assalam-o-Alaikum%20Engr%20Dawood,%20I%20visited%20your%20portfolio." target="_blank" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm shadow-lg shadow-cyan-500/20 transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-base"></i> Let's Talk
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-slate-300 hover:text-white p-2 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden lg:hidden glass-panel border-t border-white/10 px-4 pt-3 pb-6 space-y-2">
+            <a href="index.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">Home</a>
+            <a href="about.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">About</a>
+            <a href="projects.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">Projects</a>
+            <a href="certifications.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">Certifications</a>
+            <a href="services.html" class="block px-3 py-2.5 rounded-lg text-slate-300 hover:bg-white/5">Services</a>
+            <a href="contact.html" class="block px-3 py-2.5 rounded-lg bg-cyan-400/10 text-cyan-400 font-semibold">Contact</a>
+            <a href="https://wa.me/923295922734" target="_blank" class="block text-center mt-3 px-4 py-3 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 text-slate-950 font-bold">
+                <i class="fab fa-whatsapp mr-2"></i> Chat on WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- ================= CONTACT HEADER & DIRECT CHANNELS ================= -->
+    <main class="pt-32 pb-24 lg:pt-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="max-w-2xl mb-14">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-cyan-400/10 text-cyan-300 font-mono text-xs uppercase tracking-widest">
+                    Get In Touch
+                </span>
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-white mt-3 leading-tight">
+                    Let's Work <span class="text-gradient">Together</span>
+                </h1>
+                <p class="text-slate-400 mt-4 text-base sm:text-lg leading-relaxed">
+                    Reach out directly via WhatsApp or Email for websites, PHP & MySQL systems, C++ tasks, graphic designing, data entry, or computer typing.
+                </p>
+            </div>
+
+            <!-- Direct Contact Cards -->
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+
+                <!-- WhatsApp Card -->
+                <div class="bento-card rounded-3xl p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-emerald-400/10 text-emerald-400 flex items-center justify-center text-2xl">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-emerald-400/10 text-emerald-400 font-mono text-xs">Fast Response</span>
+                        </div>
+                        <h2 class="text-2xl font-bold text-white">WhatsApp</h2>
+                        <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                            Send a quick message or share your requirements directly on WhatsApp.
+                        </p>
+                        <p class="text-emerald-400 font-mono text-base font-semibold mt-4">
+                            +92 329 5922734
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-5 border-t border-slate-800 flex flex-wrap gap-3">
+                        <a href="https://wa.me/923295922734?text=Assalam-o-Alaikum%20Engr%20Dawood,%20I%20would%20like%20to%20discuss%20a%20task." target="_blank" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition flex items-center gap-2">
+                            <i class="fab fa-whatsapp text-base"></i> Chat on WhatsApp
+                        </a>
+                        <button type="button" onclick="copyText('+92 329 5922734', this)" class="px-4 py-3 rounded-xl glass-panel hover:border-emerald-400/50 text-slate-300 hover:text-white font-mono text-xs transition flex items-center gap-2">
+                            <i class="far fa-copy"></i> <span>Copy Number</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Email Card -->
+                <div class="bento-card rounded-3xl p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-cyan-400/10 text-cyan-400 flex items-center justify-center text-2xl">
+                                <i class="far fa-envelope"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300 font-mono text-xs">Detailed Briefs</span>
+                        </div>
+                        <h2 class="text-2xl font-bold text-white">Email</h2>
+                        <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+                            Best for sending detailed project specs, documents, or formal inquiries.
+                        </p>
+                        <p class="text-cyan-400 font-mono text-base font-semibold mt-4 break-all">
+                            dawoodshahbjr3@gmail.com
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-5 border-t border-slate-800 flex flex-wrap gap-3">
+                        <a href="mailto:dawoodshahbjr3@gmail.com?subject=Project%20Inquiry%20-%20Engr%20Dawood" class="px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-400 to-indigo-500 hover:from-cyan-300 hover:to-indigo-400 text-slate-950 font-bold text-sm transition flex items-center gap-2">
+                            <i class="far fa-paper-plane"></i> Send an Email
+                        </a>
+                        <button type="button" onclick="copyText('dawoodshahbjr3@gmail.com', this)" class="px-4 py-3 rounded-xl glass-panel hover:border-cyan-400/50 text-slate-300 hover:text-white font-mono text-xs transition flex items-center gap-2">
+                            <i class="far fa-copy"></i> <span>Copy Email</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Helpful Details Before Reaching Out -->
+            <div class="bento-card rounded-3xl p-7 sm:p-9">
+                <span class="text-xs font-mono text-cyan-400 uppercase tracking-widest">Quick Checklist</span>
+                <h2 class="text-xl sm:text-2xl font-bold text-white mt-2">What to Share When You Message</h2>
+                <div class="grid sm:grid-cols-3 gap-6 mt-6">
+                    <div class="glass-panel rounded-2xl p-5">
+                        <span class="text-xs font-mono text-cyan-400">01 / SCOPE</span>
+                        <h3 class="text-white font-bold text-sm mt-1">What You Need</h3>
+                        <p class="text-slate-400 text-xs mt-2 leading-relaxed">
+                            Mention whether you need a website, PHP/MySQL system, C++ task, graphic design, data entry, or typing.
+                        </p>
+                    </div>
+                    <div class="glass-panel rounded-2xl p-5">
+                        <span class="text-xs font-mono text-indigo-400">02 / DETAILS</span>
+                        <h3 class="text-white font-bold text-sm mt-1">Key Requirements</h3>
+                        <p class="text-slate-400 text-xs mt-2 leading-relaxed">
+                            Share any reference links, sample files, features, or formatting details you already have.
+                        </p>
+                    </div>
+                    <div class="glass-panel rounded-2xl p-5">
+                        <span class="text-xs font-mono text-emerald-400">03 / TIMELINE</span>
+                        <h3 class="text-white font-bold text-sm mt-1">Target Deadline</h3>
+                        <p class="text-slate-400 text-xs mt-2 leading-relaxed">
+                            Let me know your expected timeline so we can plan a smooth and realistic schedule.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="border-t border-slate-800 bg-[#04070d] pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 pb-10 border-b border-slate-800/80">
+                <div class="md:col-span-2">
+                    <a href="index.html" class="text-2xl font-bold text-white">Engr <span class="text-cyan-400">Dawood</span></a>
+                    <p class="text-slate-400 text-sm mt-3 max-w-md leading-relaxed">
+                        Software Engineer & Creative Designer working with HTML, CSS, JS, PHP & MySQL, C++, Graphic Designing, Data Entry, and Computer Typing.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-xs uppercase tracking-wider">Pages</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="index.html" class="hover:text-cyan-400 transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-cyan-400 transition">About</a></li>
+                        <li><a href="projects.html" class="hover:text-cyan-400 transition">Projects</a></li>
+                        <li><a href="certifications.html" class="hover:text-cyan-400 transition">Certifications</a></li>
+                        <li><a href="services.html" class="hover:text-cyan-400 transition">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-cyan-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4 text-xs uppercase tracking-wider">Contact</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="https://wa.me/923295922734" target="_blank" class="hover:text-emerald-400 transition"><i class="fab fa-whatsapp mr-2"></i>+92 329 5922734</a></li>
+                        <li><a href="mailto:dawoodshahbjr3@gmail.com" class="hover:text-cyan-400 transition"><i class="far fa-envelope mr-2"></i>dawoodshahbjr3@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 Engr Dawood. All Rights Reserved.</p>
+                <p>Built by Engr Dawood</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        function copyText(value, btn) {
+            navigator.clipboard.writeText(value).then(() => {
+                const label = btn.querySelector('span');
+                const original = label.textContent;
+                label.textContent = 'Copied!';
+                setTimeout(() => {
+                    label.textContent = original;
+                }, 1800);
+            });
+        }
+    </script>
+</body>
+</html>
